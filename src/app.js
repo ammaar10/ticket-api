@@ -6,8 +6,13 @@ app.use(express.json());
 
 app.get('/health', (req, res) => res.json({ status: 'ok' }));
 
-// routes will be added here
+// routes
+app.use("/api/auth", require("./routes/auth"));
+
+app.use('/api/events', require('./routes/events'));
+app.use('/api/bookings', require('./routes/bookings'));
 
 app.use(errorHandler);
 
 module.exports = app;
+
