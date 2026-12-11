@@ -21,7 +21,7 @@ Node.js, Express 5, PostgreSQL 16, `pg`, `node-pg-migrate`, `bcryptjs`, `jsonweb
 You need Node 20+ and Docker.
 
 ```bash
-git clone [https://github.com/your-username/ticket-api.git](https://github.com/your-username/ticket-api.git)
+git clone [https://github.com/ammaar10/ticket-api.git](https://github.com/ammaar10/ticket-api.git)
 cd ticket-api
 npm install
 ```
